@@ -1,0 +1,22 @@
+.dolphy-float-about.is-about-page {
+  opacity: 0.72;
+}
+
+html[data-theme="light"] .dolphy-float-about.is-about-page,
+html[data-theme="lightest"] .dolphy-float-about.is-about-page {
+  opacity: 0.78;
+}
+
+html[data-theme="light"] .dolphy-float-about:hover,
+html[data-theme="lightest"] .dolphy-float-about:hover,
+.dolphy-float-about:hover {
+  opacity: 0.92;
+  transform: scale(1.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dolphy-float-about {
+    transition: opacity 0.2s ease;
+    transform: none;
+  }
+}

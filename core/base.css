@@ -1,0 +1,103 @@
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.14s;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--dolphy-bg-color);
+}
+
+/* Fallbacks: native Global Styles can override these when the Typography module is off. */
+:where(body),
+body.dolphy-has-typography {
+  font-family: var(--dolphy-font);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: normal;
+}
+
+body {
+  margin: 0;
+  color: var(--dolphy-text);
+  background-color: var(--dolphy-bg-color);
+  text-rendering: optimizeLegibility;
+  position: relative;
+  z-index: 0;
+}
+
+html:not([data-theme="light"]):not([data-theme="lightest"]) body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Shared container alignment */
+.dolphy-container {
+  width: 100%;
+  max-width: var(--dolphy-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--dolphy-pad-x);
+  padding-right: var(--dolphy-pad-x);
+}
+
+/* Main reading column & essays */
+.dolphy-main {
+  padding-top: 2.5rem;
+  padding-bottom: 5rem;
+}
+
+.dolphy-article {
+  background-color: var(--dolphy-surface);
+  padding: 2.25rem var(--dolphy-pad-x);
+  margin-bottom: 3.5rem;
+}
+
+.wp-block-post {
+  scroll-margin-top: 2rem;
+}
+
+.wp-block-post .dolphy-article {
+  margin-bottom: 0;
+}
+
+/* Divider hidden by default unless components/essay-divider is enabled */
+.dolphy-divider {
+  display: none;
+}
+
+/* Comments & Footer structural spacing */
+.dolphy-comments {
+  background-color: var(--dolphy-surface);
+  padding: 2rem var(--dolphy-pad-x);
+  margin-top: 2rem;
+  font-size: 14px;
+}
+
+.dolphy-comments a {
+  color: var(--dolphy-link);
+}
+
+.dolphy-footer {
+  padding-top: 2rem;
+  padding-bottom: 3.5rem;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --dolphy-pad-x: 1.25rem;
+  }
+  .dolphy-article {
+    padding: 1.25rem 0;
+  }
+}

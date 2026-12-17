@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": false,
+    "layout": {
+      "contentSize": "670px",
+      "wideSize": "782px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "background", "color": "#121417", "name": "Dark Background" },
+        { "slug": "foreground", "color": "#c8cbd2", "name": "Body Ink" },
+        { "slug": "heading", "color": "#e8eaee", "name": "Heading Ink" },
+        { "slug": "accent", "color": "#f5f2d0", "name": "Warm Accent" },
+        { "slug": "muted", "color": "#969ba3", "name": "Muted" }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "System Sans",
+          "slug": "system-sans",
+          "fontFamily": "\"Trebuchet MS\", \"Tahoma\", system-ui, -apple-system, sans-serif"
+        }
+      ]
+    }
+  }
+}

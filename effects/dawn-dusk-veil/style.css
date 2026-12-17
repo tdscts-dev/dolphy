@@ -1,0 +1,51 @@
+/* Click-scoped smooth luminance transition (zero idle overhead) */
+html.dolphy-theme-transitioning {
+  --dolphy-t-bg: calc(var(--dolphy-mode-switch-time, 1s) * var(--dolphy-mode-switch-bg-scale, 0.6));
+  --dolphy-t-img: calc(var(--dolphy-mode-switch-time, 1s) * var(--dolphy-mode-switch-bg-scale, 0.6));
+  --dolphy-t-text: calc(var(--dolphy-mode-switch-time, 1s) * var(--dolphy-mode-switch-font-scale, 0.4));
+  --dolphy-t-text-delay: 0s;
+  --dolphy-t-text-ease: linear;
+}
+
+html.dolphy-theme-transitioning,
+html.dolphy-theme-transitioning body,
+html.dolphy-theme-transitioning .dolphy-bg-corridor {
+  transition: background-color var(--dolphy-t-bg) linear, opacity var(--dolphy-t-bg) linear, color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay);
+}
+
+html.dolphy-theme-transitioning .dolphy-bg-dark,
+html.dolphy-theme-transitioning .dolphy-bg-light {
+  transition: opacity var(--dolphy-t-img) linear;
+}
+
+html.dolphy-theme-transitioning .wp-site-blocks :is(h1, h2, h3, h4, h5, h6, p, ul, ol, li, a, strong, b, em, cite, figcaption, blockquote, code, pre, .dolphy-meta, .dolphy-footer),
+html.dolphy-theme-transitioning .dolphy-index-list li,
+html.dolphy-theme-transitioning .dolphy-index-list a,
+html.dolphy-theme-transitioning .dolphy-index-date {
+  transition: color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay), background-color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay), border-color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay), text-decoration-color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay);
+}
+
+html.dolphy-theme-transitioning .dolphy-index-panel {
+  transition: background-color var(--dolphy-t-bg) linear, border-color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay);
+}
+
+html.dolphy-theme-transitioning .wp-site-blocks blockquote::before {
+  transition: background-color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay);
+}
+
+html.dolphy-theme-transitioning .dolphy-divider {
+  transition: color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay);
+}
+
+html.dolphy-theme-transitioning .dolphy-rail-btn {
+  transition: color var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay), opacity var(--dolphy-t-text) var(--dolphy-t-text-ease) var(--dolphy-t-text-delay), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.dolphy-theme-transitioning,
+  html.dolphy-theme-transitioning *,
+  html.dolphy-theme-transitioning *::before,
+  html.dolphy-theme-transitioning *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

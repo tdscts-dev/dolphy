@@ -1,0 +1,69 @@
+.dolphy-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: var(--dolphy-divider-margin-y, 18rem) auto;
+  color: var(--dolphy-heading);
+  pointer-events: none;
+}
+
+.dolphy-divider-star {
+  width: var(--dolphy-divider-star-size, 18px);
+  height: var(--dolphy-divider-star-size, 18px);
+  flex-shrink: 0;
+  opacity: var(--dolphy-divider-opacity, 0.22);
+  transform: rotate(36deg);
+}
+
+.dolphy-divider-star-link {
+  color: inherit;
+  display: inline-flex;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+body.dolphy-has-index-overlay .dolphy-divider-star {
+  pointer-events: auto;
+  cursor: pointer;
+  padding: 10px;
+  box-sizing: content-box;
+  outline: none;
+  transition: opacity 0.25s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.dolphy-has-index-overlay .dolphy-divider-star-link {
+  color: inherit;
+}
+
+body.dolphy-has-index-overlay .dolphy-divider-star:focus {
+  outline: none;
+}
+
+body.dolphy-has-index-overlay .dolphy-divider-star:hover,
+body.dolphy-has-index-overlay .dolphy-divider-star:focus-visible {
+  opacity: 0.92;
+  transform: rotate(36deg) scale(1.12);
+  outline: none;
+}
+
+body.dolphy-has-index-overlay.dolphy-menu-open .dolphy-divider-star {
+  opacity: 0.92;
+  transform: rotate(72deg) scale(1.08);
+}
+
+.wp-block-post-template > li:last-child .dolphy-divider {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.dolphy-has-index-overlay .dolphy-divider-star {
+    transition: opacity 0.2s ease;
+    transform: rotate(36deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .dolphy-divider {
+    margin: calc(var(--dolphy-divider-margin-y, 18rem) * 0.45) auto;
+  }
+}

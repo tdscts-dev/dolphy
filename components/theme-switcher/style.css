@@ -1,0 +1,47 @@
+/* Light-mode optical prose size offset */
+html[data-theme="light"],
+html[data-theme="lightest"] {
+  --dolphy-prose-offset: var(--dolphy-light-size-offset, 2px);
+}
+
+.dolphy-float-toggle svg {
+  width: var(--dolphy-mode-btn-width, 26px);
+  height: auto;
+}
+
+html[data-theme="light"] .dolphy-float-toggle:hover,
+html[data-theme="lightest"] .dolphy-float-toggle:hover,
+.dolphy-float-toggle:hover {
+  opacity: 0.92;
+  transform: scale(1.06);
+}
+
+/* 4-stage glasses lens tinting */
+.dolphy-icon-sunglasses {
+  display: none;
+}
+
+html[data-theme="dark"] .dolphy-icon-glasses .dolphy-lens {
+  fill: color-mix(in srgb, var(--dolphy-heading) 24%, transparent);
+}
+
+html[data-theme="light"] .dolphy-icon-glasses,
+html[data-theme="lightest"] .dolphy-icon-glasses {
+  display: none;
+}
+
+html[data-theme="light"] .dolphy-icon-sunglasses,
+html[data-theme="lightest"] .dolphy-icon-sunglasses {
+  display: block;
+}
+
+html[data-theme="light"] .dolphy-icon-sunglasses path[fill="currentColor"] {
+  fill: color-mix(in srgb, var(--dolphy-heading) 45%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dolphy-float-toggle {
+    transition: opacity 0.2s ease;
+    transform: none;
+  }
+}

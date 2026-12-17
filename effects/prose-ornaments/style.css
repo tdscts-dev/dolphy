@@ -1,0 +1,74 @@
+:root {
+  --dolphy-sphere-hi: #ffffff;
+  --dolphy-sphere-mid: #b4b8c2;
+  --dolphy-sphere-lo: #3a3f4a;
+  --dolphy-sphere-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="darkest"] {
+  --dolphy-sphere-hi: #eceef2;
+  --dolphy-sphere-mid: #9fa4ae;
+  --dolphy-sphere-lo: #2a2e36;
+  --dolphy-sphere-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+html[data-theme="light"] {
+  --dolphy-sphere-hi: #8a8a86;
+  --dolphy-sphere-mid: #2a2a28;
+  --dolphy-sphere-lo: #050505;
+  --dolphy-sphere-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+}
+
+html[data-theme="lightest"] {
+  --dolphy-sphere-hi: #888888;
+  --dolphy-sphere-mid: #222222;
+  --dolphy-sphere-lo: #000000;
+  --dolphy-sphere-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+}
+
+/* 3D solid-sphere list bullets */
+.wp-block-post-content ul {
+  list-style: none;
+}
+
+.wp-block-post-content ul > li {
+  position: relative;
+}
+
+.wp-block-post-content ul > li::before {
+  content: "";
+  position: absolute;
+  left: -1.15rem;
+  top: 0.62em;
+  width: var(--dolphy-bullet-size, 7px);
+  height: var(--dolphy-bullet-size, 7px);
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 30%, var(--dolphy-sphere-hi) 0%, var(--dolphy-sphere-mid) 52%, var(--dolphy-sphere-lo) 100%);
+  box-shadow: var(--dolphy-sphere-shadow);
+  pointer-events: none;
+}
+
+/* 2px tapered blockquote spindle */
+.wp-block-post-content blockquote {
+  border-left: none;
+}
+
+.wp-block-post-content blockquote::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: var(--dolphy-quote-spindle, 2px);
+  border-radius: 50%;
+  background-color: var(--dolphy-quote-border);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.45) 14%, #000 32%, #000 68%, rgba(0, 0, 0, 0.45) 86%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.45) 14%, #000 32%, #000 68%, rgba(0, 0, 0, 0.45) 86%, transparent 100%);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .wp-block-post-content ul > li::before {
+    left: -1rem;
+  }
+}

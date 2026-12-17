@@ -1,0 +1,11 @@
+/* Whole page recedes smoothly into depth when index overlay opens */
+.wp-site-blocks {
+  transform-origin: 50% var(--dolphy-origin-y, 50vh);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+}
+
+body.dolphy-menu-open .wp-site-blocks {
+  transform: scale(var(--dolphy-menu-recess-scale, 0.8));
+  opacity: var(--dolphy-menu-recess-opacity, 0.42);
+  pointer-events: none;
+}

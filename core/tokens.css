@@ -1,0 +1,25 @@
+:root {
+  --dolphy-font: "Trebuchet MS", "Tahoma", system-ui, -apple-system, sans-serif;
+  --dolphy-mono-font: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --dolphy-reading-width: 670px;
+  --dolphy-pad-x: 1.75rem;
+  --dolphy-width: calc(var(--dolphy-reading-width) + 4 * var(--dolphy-pad-x));
+
+  --dolphy-prose-offset: 0px;
+  --dolphy-light-size-offset: 2px;
+
+  /* Default Dark Semantic Palette Fallbacks */
+  --dolphy-bg-color: #121417;
+  --dolphy-surface: transparent;
+  --dolphy-text: #c8cbd2;
+  --dolphy-heading: #e8eaee;
+  --dolphy-title: #f5f2d0;
+  --dolphy-muted: #969ba3;
+  --dolphy-link: #ffffe0;
+  --dolphy-accent: #ffffe0;
+  --dolphy-link-underline: rgba(255, 255, 224, 0.35);
+  --dolphy-border: rgba(255, 255, 255, 0.14);
+  --dolphy-quote-border: rgba(255, 255, 224, 0.4);
+  --dolphy-panel-bg: rgba(16, 18, 22, 0.82);
+  --dolphy-code-bg: #1a1d22;
+}

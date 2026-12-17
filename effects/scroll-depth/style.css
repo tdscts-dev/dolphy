@@ -1,0 +1,28 @@
+body.dolphy-depth-ready .wp-block-post .dolphy-article {
+  transition: transform var(--dolphy-depth-transition, 650ms) cubic-bezier(0.22, 1, 0.36, 1), opacity var(--dolphy-depth-transition, 550ms) ease;
+}
+
+.wp-block-post.is-above .dolphy-article {
+  transform-origin: 50% 100%;
+  transform: scale(var(--dolphy-depth-scale, 0.8));
+  opacity: var(--dolphy-depth-opacity, 0.44);
+}
+
+.wp-block-post.is-below .dolphy-article {
+  transform-origin: 50% 0%;
+  transform: scale(var(--dolphy-depth-scale, 0.8));
+  opacity: var(--dolphy-depth-opacity, 0.44);
+}
+
+.wp-block-post.is-active .dolphy-article {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.wp-block-post.is-active.is-origin-top .dolphy-article {
+  transform-origin: 50% 0%;
+}
+
+.wp-block-post.is-active.is-origin-bottom .dolphy-article {
+  transform-origin: 50% 100%;
+}

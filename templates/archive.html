@@ -1,0 +1,40 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:query {"queryId":0,"query":{"postType":"post","order":"desc","orderBy":"date","inherit":true},"tagName":"main","className":"dolphy-main"} -->
+<main class="wp-block-query dolphy-main">
+  <!-- wp:group {"className":"dolphy-container"} -->
+  <div class="wp-block-group dolphy-container">
+    <!-- wp:query-title {"type":"archive"} /-->
+    <!-- wp:post-template -->
+    <!-- wp:group {"tagName":"article","className":"dolphy-article"} -->
+    <article class="wp-block-group dolphy-article">
+      <!-- wp:post-title {"isLink":true} /-->
+      <!-- wp:post-content /-->
+      <!-- wp:group {"className":"dolphy-meta"} -->
+      <div class="wp-block-group dolphy-meta">
+        <!-- wp:post-date /-->
+      </div>
+      <!-- /wp:group -->
+    </article>
+    <!-- /wp:group -->
+    <!-- wp:group {"className":"dolphy-divider"} -->
+    <div class="wp-block-group dolphy-divider"></div>
+    <!-- /wp:group -->
+    <!-- /wp:post-template -->
+
+    <!-- wp:query-pagination {"className":"dolphy-pagination"} -->
+      <!-- wp:query-pagination-previous {"label":"← Newer"} /-->
+      <!-- wp:query-pagination-next {"label":"Older →"} /-->
+    <!-- /wp:query-pagination -->
+
+    <!-- wp:query-no-results -->
+    <!-- wp:paragraph -->
+    <p>No posts in this archive yet.</p>
+    <!-- /wp:paragraph -->
+    <!-- /wp:query-no-results -->
+  </div>
+  <!-- /wp:group -->
+</main>
+<!-- /wp:query -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

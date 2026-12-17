@@ -1,0 +1,58 @@
+/* Left-edge floating vertical rail */
+.dolphy-rail {
+  position: fixed;
+  top: 0;
+  left: var(--dolphy-rail-left, 14px);
+  height: 100vh;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  pointer-events: none;
+}
+
+.dolphy-rail-btn {
+  pointer-events: auto;
+  appearance: none;
+  background: transparent;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  color: var(--dolphy-heading);
+  opacity: var(--dolphy-rail-opacity, 0.34);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: opacity 0.25s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[data-theme="light"] .dolphy-rail-btn,
+html[data-theme="lightest"] .dolphy-rail-btn {
+  opacity: calc(var(--dolphy-rail-opacity, 0.34) + 0.04);
+}
+
+@media (max-width: 860px) and (min-width: 641px) {
+  .dolphy-rail {
+    left: 10px;
+  }
+  body.dolphy-has-sidebar .dolphy-main {
+    padding-left: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dolphy-rail {
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--dolphy-mobile-bar-height, 48px);
+    flex-direction: row;
+    justify-content: space-evenly;
+    background: linear-gradient(180deg, var(--dolphy-bg-color) 62%, transparent 100%);
+  }
+  body.dolphy-has-sidebar .dolphy-main {
+    padding-top: calc(var(--dolphy-mobile-bar-height, 48px) + 1rem);
+  }
+}
