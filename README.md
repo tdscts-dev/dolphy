@@ -6,6 +6,8 @@ Inspired by Eric Dolphy's 1964 jazz album *Out to Lunch!*.
 
 ![Dolphy theme screenshot](screenshot.png)
 
+**[Download Dolphy 1.3.3 (installable ZIP)](../../releases/download/v1.3.3/dolphy-1.3.3.zip)**
+
 ## Features
 
 - **Long-form reading layout** with a comfortable reading width and restrained typography.
@@ -58,6 +60,10 @@ You can also copy the `dolphy` folder directly into `wp-content/themes/` on a se
 - Theme defaults live in `config.php`. Runtime changes made in the Studio are stored separately, so `config.php` stays unchanged.
 - Modules live under `components/`, `effects/`, and `tools/`. Each module can be turned on or off from the Studio.
 - The theme uses standard WordPress block theme files: `templates/`, `parts/`, and `theme.json`.
+
+## Support
+
+Dolphy is provided as-is, with no support, bug reports, feature requests, or troubleshooting. You are welcome to fork it under the MIT License and adapt it to your needs.
 
 ## License
 
